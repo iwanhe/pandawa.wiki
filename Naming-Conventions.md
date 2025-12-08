@@ -1,15 +1,13 @@
-# Naming Convention (Oracle)
+# Konvensi Penamaan Oracle
 
-Halaman ini menjorok pada pedoman penamaan objek di Oracle. Dokumen lengkap:
-https://github.com/iwanhe/pandawa/blob/main/naming-convention-oracle.md
+File sumber: naming-convention-oracle.md — https://github.com/iwanhe/pandawa/blob/main/naming-convention-oracle.md
 
-Poin penting:
-- Nama table: PREFIX_ENTITY (mis. GL_ACCOUNT)
-- Nama sequence: SEQ_<TABLE> (mis. SEQ_GL_ACCOUNT)
-- Nama constraint: CON_<TYPE>_<TABLE> (mis. CON_PK_GL_ACCOUNT)
-- Package: PKG_<DOMAIN>_UTIL atau PKG_<MODULE>_API
-- Procedure/function: gunakan verb_noun (mis. create_invoice, calc_tax)
-- Gunakan uppercase konsisten di DDL
-- Hindari keyword reserved dan spasi; gunakan underscore untuk pemisah
+Ringkasan:
+- Prefix untuk objek: gunakan prefiks modul (mis. AP_, FA_, GL_) untuk memudahkan identifikasi.
+- Tabel: MODULE_ENTITY (contoh: AP_INVOICE)
+- Kolom: gunakan snake_case atau UPPER_CASE dengan konsistensi di seluruh repo
+- Package/procedure/function: PKG_MODULE_ACTION, PROC_MODULE_ACTION, FUNC_MODULE_ACTION
+- Penamaan index/constraint: IDX_<table>_<col>, PK_<table>, FK_<table>_<ref>
+- Versi dan change log: sertakan header komentar dengan tanggal, author, dan ringkasan perubahan
 
-Contoh dan pola per module tersedia di dokumen lengkap.
+Ikuti dokumen lengkap untuk aturan pengecualian, batasan panjang nama, dan contoh praktis.

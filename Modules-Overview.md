@@ -1,23 +1,15 @@
-# Modules Overview
+# Ringkasan Modul Utama
 
-Struktur direktori utama:
-- ap/          : Accounts Payable
-- apex-sert/   : (Apex related sertifikasi / skrip)
-- apextoebs/   : Utilities untuk integrasi APEX -> EBS
-- dnn/         : (modul DNN, jika digunakan)
-- ebtax/       : e-Billing / tax related scripts
-- fa/          : Fixed Assets
-- frappe/      : (frappe integrations)
-- gl/          : General Ledger
-- glt/         : (GL tools)
-- meta/        : Metadata helpers
-- nsti/        : NSTI module
-- opc/         : OPC module
-- opm/         : OPM module
-- po/          : Purchase Order
-- standardization/: standar & alat bantu
-- sysadmin/    : tooling sysadmin
-- training/    : materi training
+Berikut ringkasan singkat modul-modul yang ada (berdasarkan nama direktori). Untuk tiap modul, halaman terpisah bisa dibuat bila diperlukan.
 
-Catatan:
-Setiap folder modul biasanya berisi skrip DDL, package PL/SQL, dan deployment instructions. Jika sebuah modul kosong, tambahkan README modul yang menjelaskan tujuan modul dan lokasi skrip.
+- ap — Accounts Payable: skrip input invoice, matching, payment batches.
+- fa — Fixed Assets: asset master, depreciation, transfer, disposal.
+- gl — General Ledger: posting, period close, jurnal otomatis.
+- po — Purchasing: purchase requisition, PO, approval workflow.
+- ebtax — Electronic tax handling: format & integrasi e-billing/pajak.
+- apextoebs — Integrasi APEX ke EBS (Oracle E-Business Suite).
+- frappe — Hook atau modul untuk ERPNext/Frappe integrasi.
+- sysadmin — Skrip admin (backup, job scheduler, monitoring).
+- standardization — Template, standar, contoh implementasi.
+
+Masing-masing direktori berisi file PL/SQL, skrip deploy, dan dokumentasi minimal. Sebutkan modul mana yang ingin Anda dokumentasikan secara rinci — saya akan buat halaman per modul (API, prosedur, skrip deploy, contoh).

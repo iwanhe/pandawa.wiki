@@ -1,25 +1,20 @@
 # Pandawa — Wiki Utama
 
-Selamat datang di Wiki proyek Pandawa.
+Selamat datang di wiki untuk repository "pandawa". Repositori ini berisi kumpulan paket dan standar pengembangan (banyak berisi PLSQL dengan beberapa modul Java dan skrip Awk) yang digunakan untuk integrasi dan implementasi aplikasi ERP/Oracle.
 
-Repository ini berisi kumpulan standar, skrip, dan referensi implementasi untuk projek berbasis Oracle (PL/SQL) dan beberapa utility Java/AWK.
+Isi utama:
+- Struktur modul per area fungsional (ap, fa, gl, po, dan lain-lain)
+- Standar pengembangan Oracle / PL/SQL
+- Konvensi penamaan
+- Metodologi implementasi aplikasi
+- Dokumentasi modul dan referensi
 
-Ringkasan komposisi bahasa di repo:
-- PLSQL: 79.2%
-- Java: 13.7%
-- Awk: 7.1%
+Referensi langsung:
+- README repository: https://github.com/iwanhe/pandawa/blob/main/README.md
+- Standar Oracle / Dev: https://github.com/iwanhe/pandawa/blob/main/oracle-dev-standards.md
+- Konvensi penamaan: https://github.com/iwanhe/pandawa/blob/main/naming-convention-oracle.md
+- Metodologi implementasi: https://github.com/iwanhe/pandawa/blob/main/apps-implementation-methodology.md
 
-Dokumen utama di repo:
-- README: https://github.com/iwanhe/pandawa/blob/main/README.md
-- Oracle Dev Standards: https://github.com/iwanhe/pandawa/blob/main/oracle-dev-standards.md
-- Naming Convention (Oracle): https://github.com/iwanhe/pandawa/blob/main/naming-convention-oracle.md
-- Apps Implementation Methodology: https://github.com/iwanhe/pandawa/blob/main/apps-implementation-methodology.md
+Bahasa utama: PLSQL (~79%), Java (~14%), Awk (~7%).
 
-Gunakan menu Wiki (kanan/atas) untuk mengakses halaman:
-- Quick Start
-- Oracle Development Standards
-- Naming Conventions
-- Apps Implementation Methodology
-- Modules Overview
-- Contributing
-- License
+Gunakan menu wiki untuk menavigasi halaman per topik (Struktur Repo, Standar, Modul, Contributing).
