@@ -340,12 +340,12 @@ Untuk keperluan testing physical backup copy:
 
 | # | File / Dokumen | URL / Lokasi |
 |---|---|---|
-| 1 | `Oracle_License_Metric.pdf` | Project files — internal document |
+| 1 | `Oracle_License_Metric.pdf` | Project files — [internal document] (https://github.com/iwanhe/pandawa/blob/main/oracle-licensing/Oracle%20License%20Metric.pdf) |
 | 2 | `OracleSoftwareLicensingBasics121721.pdf` | Project files — [oracle.com/corporate/pricing/pricelists.html](https://www.oracle.com/corporate/pricing/pricelists.html) |
-| 3 | `Oracle_Licensing_Model.pdf` | Project files — internal document |
-| 4 | `EBSFMWLicensingSlides.pdf` | Project files — internal document |
+| 3 | `Oracle_Licensing_Model.pdf` | Project files — [internal document] (https://github.com/iwanhe/pandawa/blob/main/oracle-licensing/Oracle%20Licensing%20Model.pdf) |
+| 4 | `EBSFMWLicensingSlides.pdf` | Project files — [internal document] (https://github.com/iwanhe/pandawa/blob/main/oracle-licensing/EBS-FMW-Licensing-Slides.pdf) |
 | 5 | `datarecoverylicensing070587.pdf` | Project files — [oracle.com/assets/partitioning-070609.pdf](https://www.oracle.com/assets/partitioning-070609.pdf) |
-| 6 | Oracle Processor Core Factor Table | [oracle.com — Processor Core Factor Table](https://www.oracle.com/us/products/technology/processor-core-factor-table) |
+| 6 | Oracle Processor Core Factor Table | [oracle.com — Processor Core Factor Table](https://www.oracle.com/contracts/docs/processor-core-factor-table-070634.pdf) |
 | 7 | Oracle Technology Price List | [oracle.com — Technology Price List](https://www.oracle.com/a/tech/docs/technology-price-list-070617.pdf) |
 | 8 | Oracle Application Licensing Table | [oracle.com — Applications Licensing Table](https://www.oracle.com/a/tech/docs/applications-licensing-table.pdf) |
 | 9 | Oracle Partitioning Policy | [oracle.com — Partitioning Policy](https://www.oracle.com/assets/partitioning-070609.pdf) |
