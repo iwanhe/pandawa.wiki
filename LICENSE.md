@@ -1,6 +1,5 @@
 # License
 
-Repository ini menyertakan LICENSE di root:
-https://github.com/iwanhe/pandawa/blob/main/LICENSE
+Repository PANDAWA dilisensikan di bawah **[MIT License](https://github.com/iwanhe/pandawa/blob/main/LICENSE)** — bebas digunakan, dimodifikasi, dan didistribusikan dengan tetap mencantumkan atribusi.
 
-Silakan buka file LICENSE di link di atas untuk membaca lisensi yang berlaku (terlampir pada repository).
+Skill pihak ketiga di folder `skills/` (mis. `oracle-db/`, koleksi engineering/marketing) mengikuti lisensi masing-masing sumbernya.

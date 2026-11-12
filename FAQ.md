@@ -1,13 +1,25 @@
-# FAQ Singkat
+# FAQ
 
-Q: Bahasa utama apa yang dipakai di repo?
-A: PLSQL mayoritas, disertai beberapa modul Java dan skrip Awk.
+**Standar coding mana yang berlaku?**
+[Oracle Dev Standards v1.1](Oracle-Development-Standards). File `oracle-dev-standards.md` (v1.0) sudah diarsipkan di `archive/`.
 
-Q: Di mana standar pengembangan tersedia?
-A: oracle-dev-standards.md (lihat link di halaman Home).
+**Prefix apa untuk objek database?**
+`XTD_` untuk EBS, `APX_` untuk APEX. Lihat [Naming Conventions](Naming-Conventions).
 
-Q: Bagaimana saya mendokumentasikan modul baru?
-A: Tambahkan README atau docfile di dalam direktori modul, dan update halaman Modules-Overview di wiki.
+**Bagaimana memasang P-Track atau Incident Tracking?**
+Tambahkan `custom_apps.json` sebagai custom App Gallery — langkahnya di [Aplikasi APEX](APEX-Applications).
 
-Q: Bisa bantu push wiki ini langsung ke repo?
-A: Ya — beri tahu saya untuk membuat/commit ke GitHub Wiki; saya akan minta konfirmasi dan detail (apakah mau ke repo wiki atau menambahkan markdown di folder `standardization/`).
+**Bolehkah deploy langsung ke Production?**
+Tidak, kecuali Emergency Change dengan approval Manager IT + BPO. Jalur normal: DEV → UAT → Production. Lihat [Deployment & CI/CD](Deployment-CICD).
+
+**Perubahan saya masuk kategori apa?**
+Gunakan tabel kategori di [Deployment & CI/CD](Deployment-CICD#kategori-perubahan) atau detail di [Kebijakan Manajemen Perubahan](Kebijakan-Manajemen-Perubahan-IT-Upstream-Development).
+
+**Bahasa apa yang paling banyak dipakai?**
+Kode inti PANDAWA mayoritas PL/SQL & SQL. Secara statistik GitHub, Python mendominasi karena skill library di `skills/`.
+
+**Kenapa folder `oracons/` dan `pandawa.wiki/` tidak ada saat clone?**
+Keduanya repo git terpisah di lokal dan sudah dilepas dari repo utama (Nov 2026) agar GitHub Pages bisa build. Wiki tetap di halaman ini.
+
+**Di mana situs PANDAWA dan bagaimana mengubahnya?**
+[iwanhe.github.io/pandawa](https://iwanhe.github.io/pandawa/) — sumbernya di folder `docs/`. Lihat [GitHub Pages](GitHub-Pages).

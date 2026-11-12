@@ -1,20 +1,34 @@
-# Pandawa — Wiki Utama
+# PANDAWA Wiki
 
-Selamat datang di wiki untuk repository "pandawa". Repositori ini berisi kumpulan paket dan standar pengembangan (banyak berisi PLSQL dengan beberapa modul Java dan skrip Awk) yang digunakan untuk integrasi dan implementasi aplikasi ERP/Oracle.
+**Monorepo Tim PANDAWA — IT Upstream Development, KCSI (Karya Cipta Solusi Internasional), Kudus.**
 
-Isi utama:
-- Struktur modul per area fungsional (ap, fa, gl, po, dan lain-lain)
-- Standar pengembangan Oracle / PL/SQL
-- Konvensi penamaan
-- Metodologi implementasi aplikasi
-- Dokumentasi modul dan referensi
+Repository [iwanhe/pandawa](https://github.com/iwanhe/pandawa) adalah pusat kode sumber, aplikasi Oracle APEX siap-install, API & kustomisasi Oracle EBS R12.2, standar pengembangan, pipeline CI/CD, dan Claude AI Skills Library milik Tim PANDAWA.
 
-Referensi langsung:
-- README repository: https://github.com/iwanhe/pandawa/blob/main/README.md
-- Standar Oracle / Dev: https://github.com/iwanhe/pandawa/blob/main/oracle-dev-standards.md
-- Konvensi penamaan: https://github.com/iwanhe/pandawa/blob/main/naming-convention-oracle.md
-- Metodologi implementasi: https://github.com/iwanhe/pandawa/blob/main/apps-implementation-methodology.md
+🌐 **Situs:** [https://iwanhe.github.io/pandawa/](https://iwanhe.github.io/pandawa/) — landing page ringkas untuk aplikasi, modul, skill, dan standar.
 
-Bahasa utama: PLSQL (~79%), Java (~14%), Awk (~7%).
+## Mulai dari sini
 
-Gunakan menu wiki untuk menavigasi halaman per topik (Struktur Repo, Standar, Modul, Contributing).
+| Kebutuhan | Halaman |
+|-----------|---------|
+| Developer baru | [Quick Start](Quick-Start) |
+| Memahami isi repo | [Struktur Repository](Repository-Structure) · [Indeks Direktori](Directory-Index) |
+| Memasang aplikasi APEX | [Aplikasi APEX](APEX-Applications) |
+| Script & API Oracle EBS | [Modul Oracle EBS](Modules-Overview) |
+| Standar coding | [Standar Pengembangan](Development-Standards) · [Naming Conventions](Naming-Conventions) |
+| Deploy ke UAT / Production | [Deployment & CI/CD](Deployment-CICD) · [Kebijakan Manajemen Perubahan](Kebijakan-Manajemen-Perubahan-IT-Upstream-Development) |
+| Menjalankan project implementasi | [Apps Implementation Methodology](Apps-Implementation-Methodology) |
+| AI-assisted development | [Claude Skills Library](Claude-Skills-Library) |
+| Lisensi Oracle | [Rangkuman Oracle Licensing](Rangkuman-Oracle-Licensing) |
+| Berkontribusi | [Contributing](Contributing) · [FAQ](FAQ) |
+
+## Stack utama
+
+Oracle EBS R12.2 · Oracle APEX 24.x · ORDS · PL/SQL · SQLcl · [ADT](https://github.com/jkvetina/ADT) · Python · React (Access Vault Portal)
+
+## Dokumen acuan di repo
+
+- [Oracle Dev Standards v1.1](https://github.com/iwanhe/pandawa/blob/main/oracle-dev-standards-v1.1.md) — standar terkini (v1.0 ada di `archive/`)
+- [Naming Convention](https://github.com/iwanhe/pandawa/blob/main/naming-convention-oracle.md)
+- [Apps Implementation Methodology](https://github.com/iwanhe/pandawa/blob/main/apps-implementation-methodology.md)
+- [Kebijakan Manajemen Perubahan](https://github.com/iwanhe/pandawa/blob/main/Kebijakan_Manajemen_Perubahan_IT_Upstream_Development.md)
+- [README lengkap](https://github.com/iwanhe/pandawa/blob/main/README.md)
